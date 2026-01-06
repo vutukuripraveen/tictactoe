@@ -1,0 +1,35 @@
+.game {
+  margin: 0 auto;
+  text-align: center;
+  padding: 20px;
+}
+
+.status {
+  font-size: 20px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.board {
+  display: grid;
+  justify-content: center;
+  gap: 4px;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  font-size: 32px;
+  border: 2px solid grey;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.cell:hover {
+  background: #f0f0f0;
+}
+
+.reset-button {
+  padding: 5px 10px;
+}
